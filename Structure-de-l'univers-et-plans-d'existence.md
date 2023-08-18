@@ -1,5 +1,3 @@
-Un univers flottant dans le vide
-
 ## Le Néant
 
 Peut-on dire que le Néant existe ? Les philosophes ont sûrement des réponses passionnantes à donner à cette question, mais ce n'est pas ce qui nous intéresse ici.
