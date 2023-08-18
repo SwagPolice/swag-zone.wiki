@@ -1,4 +1,4 @@
-# Un univers flottant dans le vide
+Un univers flottant dans le vide
 
 ## Le Néant
 
