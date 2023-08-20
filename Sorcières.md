@@ -35,7 +35,7 @@ Les qualités requises pour devenir une sorcière sont l'empathie, la créativit
 
 ## Jour de l'Eveil
 
-Le pouvoir démoniaque des sorcières s'éveille pour la première fois lorsque la Mère des démons juge qu'elles sont prêtes et qu'elles se trouvent face à un démon, il faut également qu'elles soient deux. Elles se voient alors attribuer des capacités magiques associées à des éléments qui correspondent aux aspirations et à la personnalité de la sorcière (lumière, ombre, eau, feu pour en citer quelques-uns) ainsi qu'un démon familier qui est autorisé à voyager entre les plans pour aider sa maîtresse et qui partage les mêmes éléments qu'elle.
+Le pouvoir démoniaque de deux sorcières s'éveille pour la première fois lorsque la Mère des démons juge qu'elles sont prêtes et qu'elles se trouvent ensemble face à un démon. Elles se voient alors attribuer des capacités magiques associées à des éléments qui correspondent aux aspirations et à la personnalité de la sorcière (lumière, ombre, eau, feu pour en citer quelques-uns) ainsi qu'un démon familier qui est autorisé à voyager entre les plans pour aider sa maîtresse et qui partage les mêmes éléments qu'elle.
 Les sorcières pressenties ne reçoivent pas d'aide extérieure, le jour de l'Eveil a donc pour issue la mort du duo de sorcières ou leur victoire sur le démon, qu'elles renvoient alors en Enfer.
 
 ## La règle des deux cœurs
