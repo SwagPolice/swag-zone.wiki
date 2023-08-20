@@ -15,6 +15,6 @@ Les plans connus à l'heure actuelle sont au nombre de trois:
 
 Un éon est une entité liée au plan d'existence né en même temps qu'elle et qui veille sur le-dit plan, il existe donc un éon pour chaque plan. Nul ne sait qui des plans ou des éons furent créés en premier mais une chose est sûre : les éons ne faisaient pas partie des plans des Créateurs lors de la naissance de l'Univers.
 Voici les éons connus à l'heure actuelle : 
-- La Vouivre astrale, du plan physique.
-- Usar Tama, du plan spirituel (scindée en deux parties : Kage Mage pour l'ombre et Arag Dernim pour la lumière).
-- La Mère des démons, du plan animique.
+- Millétoile, La Vouivre astrale, du plan physique.
+- Usar Tama, L'Eclipse prismatique, du plan spirituel (scindée en deux parties : Kage Mage pour l'ombre et Arag Dernim pour la lumière).
+- Sheoliah, la Mère des démons, du plan animique.
