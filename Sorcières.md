@@ -9,16 +9,18 @@ Leurs cheveux sont toujours magnifiques et prennent une forme de cœur lorsque l
 Il existe autant de capacités qu'il existe de sorcières, chacune ayant son propre style. Voici une liste des pouvoirs communs aux sorcières : 
 - capacités de charme et de séduction
 - vieillissement ralenti et espérance de vie accrue
+- puissance croissante selon la durée des affrontements
 - sensibilité aux événements animiques et aux âmes accrues
-- possibilité d'invoquer des démons
+- invocation de démons
 - pouvoirs magiques selon leurs affinités
+- potions et enchantements
 - manipulation d'armes démoniaques
 - puissance croissante selon la durée des affrontements
 
 # Raison d'être des sorcières
 
 Les sorcières forment une sorte de police aux frontières entre le plan physique et le plan animique, mais elles ne quittent jamais (ou seulement en de rares occasions) le plan physique. Leurs équivalents infernales sont les érinyes, qui sont d'origine démoniaques.
-La porosité entre le plan physique et le plan animique ayant toujours été exploitée par des êtres malintentionnés, la Mère des démons jugea nécessaire, en plus des érinyes, d'octroyer une fraction de son pouvoir à certaines mortelles pour lutter contre les invocateurs et les sectes, ou contre les démons et les morts dans le cas où les érinyes échoueraient à les neutraliser avant qu'ils ne passent dans le plan physique.
+La porosité entre le plan physique et le plan animique ayant toujours été exploitée par des êtres malintentionnés, Sheoliah, la Mère des démons jugea nécessaire, en plus des érinyes, d'octroyer une fraction de son pouvoir à certaines mortelles pour lutter contre les invocateurs et les sectes, ou contre les démons et les morts dans le cas où les érinyes échoueraient à les neutraliser avant qu'ils ne passent dans le plan physique.
 
 # Sabbat
 
@@ -40,12 +42,18 @@ Les qualités requises pour devenir une sorcière sont l'empathie, la créativit
 
 ## Jour de l'Eveil
 
-Le pouvoir démoniaque de deux sorcières s'éveille pour la première fois lorsque la Mère des démons juge qu'elles sont prêtes et qu'elles se trouvent ensemble face à un démon. Elles se voient alors attribuer des capacités magiques associées à des éléments qui correspondent aux aspirations et à la personnalité de la sorcière (lumière, ombre, eau, feu pour en citer quelques-uns) ainsi qu'un démon familier qui est autorisé à voyager entre les plans pour aider sa maîtresse et qui partage les mêmes éléments qu'elle.
+Le pouvoir démoniaque de deux sorcières s'éveille pour la première fois lorsque Sheoliah juge qu'elles sont prêtes et qu'elles se trouvent ensemble face à un démon. Elles se voient alors attribuer des capacités magiques associées à des éléments qui correspondent aux aspirations et à la personnalité de la sorcière (lumière, ombre, eau, feu pour en citer quelques-uns) ainsi qu'un démon familier qui est autorisé à voyager entre les plans pour aider sa maîtresse et qui partage les mêmes éléments qu'elle.
 Les sorcières pressenties ne reçoivent pas d'aide extérieure, le jour de l'Eveil a donc pour issue la mort du duo de sorcières ou leur victoire sur le démon, qu'elles renvoient alors en Enfer.
 
 ## Premier Sabbat
 
-Lors du premier sabbat, les sorcières 
+Lors du premier sabbat, les nouvelles sorcières sont invitées à se présenter devant le reste de l'assemblée et signent le pacte avec l'Enfer en présence de leurs familiers.
+Si la signature n'a lieu qu'après l'épreuve de l'Eveil, c'est que Sheoliah souhaite s'assurer des qualités de ses cibles au combat avant de leur proposer un contrat. Refuser la signature n'entraîne pas de conséquences si ce n'est la confiscation des pouvoirs des aspirantes, car cette décision se prend également à deux.
+En cas de signature, la paire de nouvelles sorcières est confiée à un duo confirmé qui sera chargé de leur apprendre les bases concernant leurs futures missions.
+
+## Formation
+
+La durée et l'intensité de l'apprentissage sont directement dépendantes des missions disponibles, qui doivent couvrir l'ensemble des situations et des capacités sans être insurmontables pour les nouvelles recrues. Généralement, elle ne dure pas plus d'une année, et les familiers peuvent prendre le relais du duo précepteur en cas de besoin, grâce à leur connaissance sans faille des mécanismes qui régissent l'énergie démoniaque.
 
 ## La règle des deux cœurs
 
@@ -57,4 +65,4 @@ Un rituel interdit permet à une sorcière d'assimiler les pouvoirs de sa compar
 
 # Quelques duos de sorcières notables
 - Jupi Mama et Kimber Rose
-- Fire Fox et Miss Selenious
+- Fire Fox et Miss Sélénious
