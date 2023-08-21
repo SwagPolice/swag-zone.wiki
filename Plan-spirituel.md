@@ -2,26 +2,34 @@
 
 Le plan spirituel est un des plans qui composent l'Univers. Particulièrement lié aux esprits, à la lumière et à l'ombre, il reste le plan le plus mystérieux de la création, malgré les nombreux disciples de la lumière et de l'ombre qui parcourent le plan physique.
 Situé à la frontière de l'Univers, il est la première barrière face au Néant, qui pourrait constituer une menace pour la réalité tout entière.
-Usar Tama, l'Eclipse, est l'Eon chargé de veiller sur ce plan.
+Usar Tama, l'Eclipse prismatique, est l'Eon chargé de veiller sur ce plan, mais les événements ont conduit à sa disparition et à l'émergence de deux entités jumelles que tout oppose : Kage Mage qui règne sur l'Ombre, et Arag Dernim sur la Lumière.
 
 # Organisation
 
-Les Enfers regroupant l'ensemble des croyances, rêves, désirs et peurs, leur organisation est quelque peu chaotique. Les panthéons se partagent le plan selon leurs importances respectives, mais il arrive régulièrement que des affrontement aient lieu, bien souvent sous la forme de festivals de musique, lors desquels des groupes du plan physique sont parfois invités.
-Chaque panthéon est chargé d'accueillir les âmes de défunts qui ont foi en eux, ce qui mène à la jalousie, par exemple, des dieux de l'Olympe envers les monothéismes plus en vogue, en ce qui concerne la Terre. La plupart des infrastructures sont cependant collectivisées, comme le Tartare et le Neuvième cercle de l'Enfer qui hébergent les pires engeances ayant vécu dans la réalité, ou à l'inverse le Paradis et les Champs-Elysées qui sont un lieu d'accueil pour les âmes les plus pures.
-Cette organisation permet d'optimiser la production d'énergie démoniaque à partir des âmes pour assurer la pérennité du plan et de ses habitants.
+Le plan spirituel est connecté aux esprits du monde des vivants, et est nourri par leurs sentiments, leurs valeurs, leurs volontés et leurs doutes. A leur mort, les mortels voient leurs trois essences rejoindre le plan qui leur correspond : le corps reste dans le monde physique, l'âme part dans le plan animique, et l'esprit rejoint le monde spirituel. L'esprit aliment alors cette dimension mais, à la différence de l'âme défunte, ne peut communiquer activement et s'intègre au flux spirituel que peuvent canaliser les Aurens, disciples de Usar Tama.
+Ce plan fut pendant très longtemps un ensemble homogène en nuances de lumières et d'ombres. Depuis la Grande Diffraction, ce domaine a changé du tout au tout, tiraillé entre l'ombre et la lumière qui ont fini par quasiment le scinder en deux. Il n'y a pas de différence fondamentale entre les royaumes de la lumière et de l'ombre, à part la luminosité et la source de leurs pouvoirs. Mais ces détails seront mieux retranscrits en suivant l'histoire des disciples d'Usar Tama, les Aurens. Eskiodens
 
-# Vie et mort dans le plan animique
+# Histoire des Aurens
 
-La vie et la mort n'ont pas le même sens dans les Enfers. L'existence dans les pensées des habitants du plan animique est la condition sine qua none pour qu'un être du plan animique puisse subsister sous une forme quelconque. Plus le nombre de personnes connaissent l'idée d'un démon, plus celui-ci est puissant. En revanche, une âme de défunt ou un démon qui oublié de tous verra son intégrité menacée, jusqu'à la dissipation totale de son énergie.
-Ainsi, le croque-mitaine ou les licornes-pégases n'ont pas à craindre de voir leurs existences diluées dans le plan animique, contrairement à des divinités perdues ou à un ancêtre très ancien.
-Si un démon est tué mais que son souvenir subsiste, son intégrité sera reconstituée après un certain temps et il pourra renaître de la gueule de Sheoliah.
+## Premiers disciples du monde spirituel
 
-# Lieux incontournables
+Le monde spirituel, dénué d'habitants, a besoin de disciples du plan physique pour s'assurer que les frontières de l'Univers sont fiables et que l'équilibre des volontés est respecté. Les Aurens, nom donné à ces disciples en raison de leur capacité à manipuler l'ombre comme la lumière, leur donnant des reflets d'or, sont donc chargés de lutter contre la tyrannie et les maux de l'esprit, en mettant à profit leur humilité, leur courage et leurs pouvoirs incommensurables, directement hérités de leur maîtresse Usar Tama.
+Les Aurens sont capables de prodiges et de miracles grâce à leur maîtrise sans faille de toutes les nuances d'ombre et de lumière, du doute et de la volonté.
 
-Les Enfers ne manquent pas d'endroit connus, en voici une liste non exhaustive : 
-- Pandaemonium, la capitale du plan animique, où vivent la plupart des démons. Il s'agit aussi du siège administratif et policier des Enfers.
-- Le Paradis (ou équivalent), lieu où les âmes défuntes qui ont fait le bien mènent une vie de rêve.
-- L'Enfer, l'inverse du Paradis (sérieusement).
-- Le Tartare, complexe pénitencier de haute sécurité, où sont enfermées les âmes et les démons les plus dangereux.
-- Le monde des rêves, où les âmes du plan physique passent un court séjour pendant leur sommeil.
-- La gueule de Sheoliah, littéralement la bouche de l'Eon de ce plan, qui donne naissance ou régénère les démons.
+## Pouvoirs
+
+Les pouvoirs de Aurens peuvent être catégorisés en deux sections, selon qu'ils soient plus liés à la lumière ou à l'ombre. Bien que peu pertinente au début, cette distinction aura son importance pour plus tard. Voici quelques pouvoirs et leurs affinités : 
+
+### Lumière / Volonté
+- sorts de protection et de soin
+- conversion de leur volonté pure en armes et armures
+- puissance et durée de vie améliorées
+
+### Ombre / Doute
+- dissimulation dans les ombres
+- illusions
+- manipulation
+
+##
+
+# Vie et mort dans le plan spirituel
