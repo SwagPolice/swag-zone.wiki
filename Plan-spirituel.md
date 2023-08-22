@@ -50,6 +50,7 @@ Devenir Insolens est un chemin qui demande de la patience et de la volonté. Il 
 Les Eskiodens sont épars dans l'Univers et ne se rencontrent qu'accidentellement. A l'inverse des Insolens, ils sont capables de passer du plan physique au plan spirituel sans contraintes ou presque.
 Les nouvelles recrues sont convoquées par Kage Mage en personne, dans le monde spirituel. Lui sont alors appris les techniques de l'ombre que l'apprenti devra parfaire seul une fois de retour dans le monde physique.
 Certains maître de l'ombre, qui n'ont pas peur des Insolens ou n'ont juste pas connaissance de la chasse aux adeptes de l'ombre, enseignent et forment les nouveaux venus choisis par Kage Mage. C'est par exemple le cas, sur Terre, du Général Chen, doyen du temple de Shatatrinh.
+Un rite de passage a également lieu pour les Eskiodens : obscurcir une étoile entière grâce au pouvoir de l'ombre.
 
 # Vie et mort dans le plan spirituel
 
@@ -61,7 +62,9 @@ A leur mort, les Aurens réalisent une assomption dans le monde sprituel : leur 
 - Esther des Atomic Babes
 - Victoria (devenue Auren)
 - Crysalis, Autorité du Haut Conseil
+- Starman, voyageur céleste
 
 ## Eskiodens
 - Alice des Atomic Babes
 - Général Shen, de la Ligue des Ombres Chinoises
+- Sélenkis, officier suprème de l'Onyxion
