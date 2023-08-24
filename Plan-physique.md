@@ -27,10 +27,22 @@ Les pirates de l'espace sont des êtres au squelette très résistant, au crâne
 
 Les fanfrelins sont de petits êtres au teint menthe avec de grandes oreilles et de grands nez. Ils ressemblent à des lutins ou à des gobelins, selon à quel point ils sont moches. Autrefois de paisibles habitants des forêts immenses de Fanfrelinia, l'arrivée de Monsieur Terreur a converti une partie d'entre eux à la puissance de la technologie, ce qui les a écartés de la magie qui était jusqu'alors leur quotidien. Une partie d'entre eux vit sur Terre depuis le retour de Monsieur Terreur, mais ils sont méprisés par les humains car relativement insupportables. Leur chef autoproclamé, Zigoto, mène la belle vie de chef de cartel à Callipolis.
 
-## 
+## Emoriens
+
+Les émoriens sont des être psychiques que l'évolution a transformés en créatures au crâne immense et au corps minuscule, en lévitation télékinésique permanente. Doués de facultés cérébrales hors du commun, ils ont notamment pris en charge Silje alors qu'elle cherchait de l'aide pour contrôler ses pouvoirs.
+
+## Loreléins
+
+Les loreléins sont des créatures sous-marines, vivant dans les océans d'hydrocarbures de la planète Lorel. Très agiles dans leur environnement liquide, il leur est interdit d'accéder à la surface car le moindre contact avec l'atmosphère les ferait prendre feu instantanément. Rares sont les loreléins assez courageux pour braver le danger et partir à l'aventure dans leur combinaison intégrale, qui les fait ressembler à des robots cracheurs de feu.
 
 # Vie et mort dans le plan physique
 
 A leur mort, les mortels voient leur corps se désagréger, leur esprit rejoindre le plan spirituel et leur âme le plan animique.
 
 # Quelques personnages notables
+- Cosmo et Dino, de la Police du Swag
+- Trisha et Skylar de Millétoile
+- Monique de la CAGEC
+- Zigoto
+- Pastel Corsaire, pirate de l'espace
+- Paradise Sunkiller
