@@ -39,6 +39,12 @@ Les loreléins sont des créatures sous-marines, vivant dans les océans d'hydro
 
 A leur mort, les mortels voient leur corps se désagréger, leur esprit rejoindre le plan spirituel et leur âme le plan animique.
 
+# Quelques lieux notables
+- Planètes : Terre, Millétoile, Fanfrelinia, Sveg, Onyxis
+- La Grande Omnithèque, qui rassemble des copies de toutes les oeuvres jamais créées dans l'Univers.
+- Auren Igma, capitale mobile des Insolens
+- Boulom, le buffet à volonté le plus en vue de la galaxie
+
 # Quelques personnages notables
 - Cosmo et Dino, de la Police du Swag
 - Trisha et Skylar de Millétoile
