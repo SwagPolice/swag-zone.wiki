@@ -13,7 +13,11 @@ Par espèce intelligente, on entend celle qui peuvent communiquer, faire des bla
 
 ## Humains
 
-Les humains sont présents en de nombreux points de l'univers. Issus de la Terre, certains d'entre eux ont fondé l'empire stellaire de Millétoile ou ont préféré rejoindre les rangs de l'Onyxion. Cette espèce a l'attention particulière de Solagara, la Source de la vie.
+Les humains sont présents en de nombreux points de l'univers. Issus de la Terre, certains d'entre eux ont fondé l'empire stellaire de Millétoile ou ont préféré rejoindre les rangs de l'Onyxion. Cette espèce a l'attention particulière de Solagara, la Source de la vie, qui a élu domicile sur leur planète d'origine.
+
+## Horoos
+
+Les Horoos sont des créatures semblables à des hiboux humanoïdes de taille humaine ou supérieure. Leur lien très puissant avec la nature les prédestine à devenir des chamans ou des druides. Leur chef, Moune, fut corrompu par un étrange masque et prêta allégeance à Teraes, Seigneur de l'Onyxion.
 
 # Vie et mort dans le plan physique
 
