@@ -9,7 +9,7 @@ Le plan physique est constitué d'amas de galaxies qui contiennent des galaxies,
 
 # Florilège d'espèces intelligentes
 
-Par espèce intelligente, on entend celle qui peuvent parler et jouer à des jeux à boire.
+Par espèce intelligente, on entend celle qui peuvent communiquer, faire des blagues (quoique...) et jouer à des jeux à boire.
 
 ## Humains
 
