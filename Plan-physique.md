@@ -1,7 +1,7 @@
 # Description
 
 Le plan physique est un des plans qui composent l'Univers. Il correspond à notre réalité, dans laquelle flotte la plus petite poussière comme la plus imposante des galaxies. C'est le plan où vivent Terriens, Milléstelliens et autres Fanfrelins, pour ne citer qu'eux. Ce fut également la partie de l'Univers conçue par Dox et Unuun lors de sa création, les autres plans n'étant que des "dommages collatéraux" pour citer Unuun.
-Millétoile, la Vouivre astrale, est l'Eon chargé de veiller sur ce plan. Ell guide les voyageurs stellaires perdus et peut confier ses pouvoirs à un mortel qui devient alors son Avatar.
+Millétoile, la Vouivre astrale, est l'Eon chargé de veiller sur ce plan. Elle guide les voyageurs stellaires perdus et peut confier ses pouvoirs à un mortel qui devient alors son Avatar.
 
 # Organisation
 
@@ -18,6 +18,16 @@ Les humains sont présents en de nombreux points de l'univers. Issus de la Terre
 ## Horoos
 
 Les Horoos sont des créatures semblables à des hiboux humanoïdes de taille humaine ou supérieure. Leur lien très puissant avec la nature les prédestine à devenir des chamans ou des druides. Leur chef, Moune, fut corrompu par un étrange masque et prêta allégeance à Teraes, Seigneur de l'Onyxion.
+
+## Pirates de l'espace
+
+Les pirates de l'espace sont des êtres au squelette très résistant, au crâne allongé et aux yeux sombres, dont la couleur varie du vert au bleu. Possiblement à l'origine des mythes sur les aliens tout verts, ce sont des nomades en quête de richesse qui parcourent l'Univers sous différentes bannières, les Flottes pirates, aussi belliqueuses entre elles qu'avec le reste du monde. Aventuriers sans limites, ils seraient détenteurs de grands secrets, qui ont plus de valeur à leurs yeux que les pierres et métaux précieux (mais pas de beaucoup).
+
+## Fanfrelins
+
+Les fanfrelins sont de petits êtres au teint menthe avec de grandes oreilles et de grands nez. Ils ressemblent à des lutins ou à des gobelins, selon à quel point ils sont moches. Autrefois de paisibles habitants des forêts immenses de Fanfrelinia, l'arrivée de Monsieur Terreur a converti une partie d'entre eux à la puissance de la technologie, ce qui les a écartés de la magie qui était jusqu'alors leur quotidien. Une partie d'entre eux vit sur Terre depuis le retour de Monsieur Terreur, mais ils sont méprisés par les humains car relativement insupportables. Leur chef autoproclamé, Zigoto, mène la belle vie de chef de cartel à Callipolis.
+
+## 
 
 # Vie et mort dans le plan physique
 
