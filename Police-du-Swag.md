@@ -32,3 +32,5 @@ Le Département Tactique et Technique développe les technologies de pointe de l
 
 # Histoire de la Police du Swag
 
+La Police du Swag est née peu après la Seconde Guerre Mondiale, sous l'impulsion du comité MODE qui souhaite alors plus de fermeté dans la discipline vestimentaire nationale, afin de débusquer les potentiels communistes du pays, qui "s'habillent mal et sont fort peu apprêtés."
+Cette volonté de lutter contre les ennemis du monde libre  fera de l'Etat un soutien de cette initiative, bien que l'homme derrière cette idée, Wanders Herstell, soit un Allemand qui ait notamment contribué à la conception des uniformes nazis. Mais bon, qu'y a-t-il de mal à s'allier avec un ennemi défait pour en défaire un autre ?
