@@ -24,4 +24,26 @@ A l'issue de cette lutte, Titanoyesque prononça la fin de la Cour des Miracles 
 
 Plusieurs années après la dissolution de la première Cour, la petite-fille de Titanoyesque, Super Ficielle, décida de fonder une nouvelle version de l'équipe de légende, principalement composée de ses amis. L'ONU, qui doutait de la capacité de ces héros à protéger le monde, accepta tout de même la proposition car le monde avait besoin de symboles auxquels se raccrocher (il faudrait éviter les révoltes au maximum). De même que pour la première équipe, leur intronisation se fit au siège des Nations Unies et il purent s'installer dans le QG historique de la Cour, à Spiridion. Ainsi, furent retransmis en mondovision les visages de Super Ficielle, Captain Joris, Textilomancien, Weedman, Jacques Hongre et Kouignaman.
 
-L'équipe se révéla beaucoup plus efficace que ce que l'ONU avait pensé, accomplissant ses missions sans bavure et avec efficacité. Cette nouvelle Cour respirait la joie de vivre et son succès fut immédiat auprès du public. Cependant, lors d'une nuit paisible comme tant d'autres, un cylindre de métal de plusieurs centaines de kilomètres de long fit son apparition dans l'espace, à une proximité inquiétante de la Terre. N'écoutant que leur courage, les héros vinrent à la rencontre de cet OVNI, qui n'était autre que le Chibrus Maximus, piloté par Monsieur Terreur en personne, revenu après des années d'exil sur la planète Fanfrelinia.
+L'équipe se révéla beaucoup plus efficace que ce que l'ONU avait pensé, accomplissant ses missions sans bavure et avec efficacité. Cette nouvelle Cour respirait la joie de vivre et son succès fut immédiat auprès du public. Cependant, lors d'une nuit paisible comme tant d'autres, un cylindre de métal de plusieurs centaines de kilomètres de long fit son apparition dans l'espace, à une proximité inquiétante de la Terre. N'écoutant que leur courage, les héros vinrent à la rencontre de cet OVNI, qui n'était autre que le Chibrus Maximus, piloté par Monsieur Terreur en personne, revenu après des années d'exil sur la planète Fanfrelinia, aidé par tout un tas de Fanfrelins devenus ses sous-fifres. Alors que le vaisseau pénien amorçait sa chute vertigineuse vers la Terre afin "d'enculer ce monde", la Cour des Miracles affrontait Monsieur Terreur lui-même sur la surface métallique de ce braquemard interstellaire. Les conditions étaient loin d'être idéales pour nos héros : l'extérieur du vaisseau devenait brûlant à cause des frottements avec l'atmosphère et la vitesse inconcevable du bolide signifiait une mort garantie en cas de mouvement non contrôlé. Monsieur Terreur, quant à lui, s'était préparé pendant des années pour son grand retour. Il ne fit donc qu'une bouchée de l'équipe, qui récitait ses dernières prières alors que, dans un éclair de lumière coloré, apparut Titanoyesque. Son objectif ne fut pas de neutraliser son ami devenu némésis, mais de mettre un terme à la course folle du vaisseau, qui allait éradiquer une grande partie du monde en cas de collision avec le sol.
+
+Utilisant tous sa puissance, il découpa le vaisseau avec ses yeux laser, tronçon par tronçon, avant de ralentir leur chute à grands renforts de pouvoirs psychiques. Cependant, il arrivait tout juste trop tard et ce qu'il restait du corps principal créa un cratère de plusieurs dizaines de mètres de diamètre, heureusement loin de toute habitation. La zone d'impact fut plus tard renommée "le trou du cul du monde" en l'honneur du plan puéril de Monsieur Terreur. Une fois au sol, les membres de la Cour, sonnés et surpris d'être encore en vie, ne furent que spectateur de ce qui allait être le match retour le plus court de l'histoire : Titanoyesque, cillant à peine sous le déluge balistique et énergétique de Monsieur Terreur, arriva à sa hauteur avant de lui décocher un phénoménal direct du droit, le mettant KO sur le coup.
+
+Alors que les agences fédérales prenaient le relais pour placer Monsieur Terreur derrière les barreaux de la prison de haute sécurité de Callipolis et gérer la situation des réfugiés fanfrelins, Titanoyesque empressa sa petite-fille de dissoudre la Cour des Miracles, en lui crachant ses quatre vérités avec un mépris évident, ne laissant aucunement paraître qu'il cherche avant tout sa sécurité et celle de ses amis. Alors que Super Ficielle bataillait avec son grand-père, certains autres, conscients de leurs faiblesses face à des menaces de ce type, prirent la décision de se retirer de la Cour, notamment le Textilomancien et Jacques Hongre, qui avaient d'autres responsabilités ailleurs. Super Ficielle, dévastée par l'abandon de ses amis et les réprimandes de son grand-père adoré, pris la décision de maintenir l'équipe afin qu'ils puissent rester un symbole pour le monde.
+
+Cependant, plus le temps passait, moins la motivation était présente et, bientôt, la Cour des Miracles ne fut plus qu'un prétexte. L'absence de missions et le manque de morale des membres restants qui ne voulaient pas abandonner sous peine de perdre le financement public, suscita l'indignation d'une partie de la population, l'autre attendant toujours, entre deux achats de BD Cour des Miracles, le jour où leurs héros favoris pourront redorer leur blason.
+
+## Liste des membres
+
+- Titanoyesque
+- Monsieur Cosmopolitan/Monsieur Terreur
+- Lesmemes le Mystérieux
+- Miss Sélénious
+- Crimson Mermaid
+- Mister Twiggle
+- Hellfish Quartet
+- Super Ficielle
+- Captain Joris
+- Weedman
+- Kouignaman
+- Jacques Hongre
+- Textilomancien
