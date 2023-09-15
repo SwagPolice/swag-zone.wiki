@@ -18,4 +18,35 @@ Silje put ainsi contrôler la pousse de ses cheveux et revenir auprès de ses am
 
 Des années plus tard, les jeunes filles devenues jeunes femmes souhaitaient plus que jamais contribuer à la grandeur de leur nation, en formant les Atomic Babes, jurant de protéger la Coalition. Voyageant à travers le cosmos à bord de l'Hexalté, elles menèrent des combats contre des armées entières, devenant une arme de dissuasion massive pour la Coalition.
 
-Un jour, le roi de Millétoile pris peur face à cette puissance terrifiante et son angoisse pris le pas sur la confiance mutuelle qui existait entre le gouvernement et les Atomic Babes. Il décida alors de les envoyer en mission pour détruire l'Opale Noire, 
+Un jour, le roi de Millétoile pris peur face à cette puissance terrifiante et son angoisse pris le pas sur la confiance mutuelle qui existait entre le gouvernement et les Atomic Babes. Il décida alors de les envoyer en mission-suicide pour détruire l'Opale Noire, le trésor le plus précieux de l'Onyxion alimentant leur empereur Teraes en énergie. Les filles avaient flairé le piège et le prirent pour une véritable trahison, mais elles ne pouvaient pas refuser un tel ordre.
+
+Leur trajet jusqu'à l'Opale Noire se fit sans encombre, comme si Teraes avait eu connaissance de ce plan et attendait que les filles viennent à lui. Le combat commença alors, les Atomic Babes se donnant corps et âmes dans la lutte, esquivant les assauts de Teraes et entaillant progressivement l'Opale. Teraes puisa alors une quantité phénoménale d'énergie dans la pierre afin de détruire tout ce qui se trouvait autour de lui. Dans un test héroïque, Silje se sacrifia pour que ses camarades puissent se sortir de ce combat perdu d'avance.
+
+Revenues à Millétoile, les héroïnes restantes furent jugées pour insubordination (la mission étant connue du roi seulement) et condamnées à l'exil sans possibilité de communiquer entre elles.
+
+Plusieurs années plus tard, les Atomic Babes furent tuées les unes après les autres par Smadja, une générale de Teraes, qui assassina également le couple royal de Millétoile devant les yeux de leurs filles.
+
+# Membres
+
+- Silje
+- Talulah
+- Eivor
+- Lomée
+- Lorelise
+- Alice
+
+# Progrès technologiques
+
+Bien que les capacités des Atomic Babes ne peuvent pas être reproduites par la technique, elles ont eu de formidables conséquences sur le progrès technologique de Millétoile, notamment grâce à Lorelise.
+
+## EVO, intelligence artificielle
+
+## Sphère de Dyson
+
+## Système de défense Galatée
+
+# Lieux notables
+
+- L'Hexalté, vaisseau spatial
+- Tour des Atomic Babes
+- Laboratoire super top secret de Lorelise
