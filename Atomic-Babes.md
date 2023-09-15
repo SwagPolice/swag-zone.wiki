@@ -1,0 +1,21 @@
+# Description
+
+Les Atomic Babes sont des super-héroïnes de la planète Millétoile élevées ensemble depuis la naissance et dont les pouvoirs proviennent de leur exposition au swagium dès le plus jeune âge. Silje, Talulah, Eivor, Lomée, Lorelise et Alice assurent la protection de la Coalition et sont responsables de nombreuses avancées technologiques.
+
+# Histoire
+
+Le projet STELLA est l'itération la plus aboutie de l'initiative Alliage, dont l'objectif est d'étudier l'effet du swagium sur l'être humain, en particulier son lien avec l'émergence de pouvoirs. La grande majorité des précédentes itérations s'étaient soldés par de cuisants échecs, tous les sujets ayant succombé des suites de leur empoisonnement au swagium sauf un, Titanoyesque, qui avait élu domicile sur la Terre.
+
+Le protocole du projet STELLA était très clair sur les actions à mettre en oeuvre : les embryons étaient conçus in vitro puis placés dans des utérus artificiels afin d'éviter la contamination des parents. Une quantité infime de swagium leur était inoculée un mois avant le terme puis, contrairement aux itérations passées, le temps d'exposition aux échantillons de métal dépendait de la volonté des enfants. La volonté semblait être un facteur déterminant pour faire s'éveiller les pouvoirs.
+
+Les sujets furent nommés selon les lettres du projet STELLA : Silje, Talulah, Eivor, Lomée, Lorelise et Alice, et placés en semi-liberté dans l'enceinte du laboratoire ultra-confidentiel de Millétoile, car personne ne pouvait prévoir la puissance des pouvoirs que les filles développeraient, si elles en étaient capables.
+
+La plupart d'entre elles éveillèrent leur puissance vers leurs 10 ans, dont les cheveux poussaient si vite que cela en devenait handicapant, à se demander s'il s'agissait de son pouvoir. Talulah avait des prédispositions pour la magie, en particulier la foudre. Eivor avait tout de l'Insolens. Lomée avait un don pour la nature et les poisons. Lorelise était en symbiose complète avec le swagium et ressemblait parfois plus à un robot qu'à un humain. Alice, elle, maîtrisait les pouvoirs de l'Ombre comme personne.
+
+Le succès était quasi complet pour cette itération, mis à part Silje qui était pourtant la plus prometteuse car possédant les gènes du couple royal de Millétoile. Les scientifiques se demandaient ce qu'il fallait en faire, mais un jour vint où ils trouvèrent Silje dans la jungle de cheveux qu'était sa chambre, en train de contrôler ses mèches par l'esprit tout en volant à travers la pièce. Ses cheveux autrefois blonds étaient à présent platine aux reflets arc-en-ciel : du swagium pur, qu'il lui était possible de façonner selon sa volonté !
+
+Silje put ainsi contrôler la pousse de ses cheveux et revenir auprès de ses amies. Les jeunes filles apprirent à développer leurs pouvoirs auprès de différentes entités et institutions : Silje fut envoyée auprès des Emoriens, Talulah rejoignit l'Académie des Mages de Millétoile, Eivor commença son mentorat auprès des Insolens, Lomée et Lorelise restèrent travailler au laboratoire de recherche et Alice disparaissait régulièrement pour s'entrainer avec Kage Mage.
+
+Des années plus tard, les jeunes filles devenues jeunes femmes souhaitaient plus que jamais contribuer à la grandeur de leur nation, en formant les Atomic Babes, jurant de protéger la Coalition. Voyageant à travers le cosmos à bord de l'Hexalté, elles menèrent des combats contre des armées entières, devenant une arme de dissuasion massive pour la Coalition.
+
+Un jour, le roi de Millétoile pris peur face à cette puissance terrifiante et son angoisse pris le pas sur la confiance mutuelle qui existait entre le gouvernement et les Atomic Babes. Il décida alors de les envoyer en mission pour détruire l'Opale Noire, 
