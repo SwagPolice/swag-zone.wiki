@@ -16,5 +16,5 @@ La première équipe était constituée de Victoria, Cosmo, Dino, Trisha, Jupi M
 
 L’équipe s’était fixé pour objectif de retrouver Alice, que la corruption avait changé et rendue hostile. Elle détenait sûrement des informations utiles à la suite des opérations.
 
-Phare après phare, l’angoisse du vide et les démons intérieurs de nos héros étaient les plus grands ennemis qu’ils avaient à affronter sur le chemin. Ils se sentaient par moment observés, écoutés et même touchés.
+Phare après phare, l’angoisse du vide et les démons intérieurs de nos héros étaient les plus grands ennemis qu’ils avaient à affronter sur le chemin. Ils se sentaient par moment observés, écoutés et même touchés, sans avoir aucune idée de ce qui se cachait dans les ténèbres.
 
