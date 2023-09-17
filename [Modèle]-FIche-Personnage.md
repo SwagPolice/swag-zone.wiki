@@ -10,6 +10,7 @@
 - Couleur des yeux : 
 - Couleur préférée : 
 - Plat favori : 
+- Boisson favorite : 
 - Lieu : 
 
 # Relations
