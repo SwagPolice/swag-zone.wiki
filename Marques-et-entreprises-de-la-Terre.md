@@ -1,0 +1,22 @@
+Voici une liste non exhaustive ni détaillée des entreprises présentes sur Terre : 
+
+- Bobo Yogo, des enseignes de glaces et yaourts
+- Tommy Buns, burgers mitrailleurs
+- Kviclic, média en ligne pour la jeunesse
+- Flint & Kro, bar à bières
+- Guaca Alcools & Spiritueux
+- Manufactures Van Kleyd, orfèvrerie et technologies
+- GardeRobe, magazine de mode
+- Pépère Pépouze, ligne de vêtements casual de la Police du Swag
+- Petit Badaud, fringues
+- Brenchilli, haute et basse couture
+- Amaze Inc.
+- Mètre et talons, chausseur
+- Le grog du petit Greg, bar
+- Le daron de la Brogue, chausseur
+- JakkuShiraku, ramens
+- Alpa Chinos, pantalons
+- Tudor, literie
+- Gelato Poguichet, glaces
+- Clé Média, production de divertissements
+- Golden Shawarma, fast-food
