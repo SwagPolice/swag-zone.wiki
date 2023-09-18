@@ -41,9 +41,22 @@ Bien que les capacités des Atomic Babes ne peuvent pas être reproduites par la
 
 ## EVO, intelligence artificielle
 
+EVO est un logiciel intelligent qui contrôle les systèmes développés par Lorelise. Il en existe plusieurs versions, souvent créées par accident : 
+- EVO : version originelle, systèmes de protection et de production énergétique de Millétoile. C'est aussi l'IA embarquée de l'Albédo, qui sera volé par le Rainbow Star.
+- REVO : version virus piratée par l'Onyxion pour retourner les systèmes de défense de Millétoile contre leur créateur.
+- EGO : version glitchée en partie fusionnée avec Lorelise après son affrontement avec Silje, elle régie la planète Elskar où Rise perfectionne ses armes autonomes.
+
 ## Sphère de Dyson
 
+Ce mode de production d'énergie consistant à ceinturer une étoile de panneaux solaires fut modernisé par Rise afin de ne plus compter sur une structure rigide vulnérable aux attaques mais sur des vaisseaux-satellites qui serviront de base à ses autres projets, les Elisées.
+
 ## Système de défense Galatée
+
+Des centaines d'Elisées connectées entre elles gravitant autour d'une planète permettent de détecter la moindre entrée dans l'espace proche et servent de première ligne de défense en cas d'assaut ennemi.
+
+## Système de sauvetage Gladius
+
+Projet connu de Lorelise seule, Gladius comprend une infanterie automatisée constituée de drones, ainsi qu'un système d'artillerie sous la forme d'un robot gigantesque, tout ceci dissimulé dans un silo sous la tour Atomic Babes. Ce système vise à protéger les citoyens en cas d'attaque sur le sol milléstellien.
 
 # Lieux notables
 
