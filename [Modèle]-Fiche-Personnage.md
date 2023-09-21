@@ -13,6 +13,8 @@
 - Boisson favorite : 
 - Lieu : 
 
+# Caractère
+
 # Relations
 
 - Affiliation : 
@@ -22,5 +24,7 @@
 # Histoire
 
 # Capacités et pouvoirs
+
+# Expressions fétiches
 
 # Miscellanées
