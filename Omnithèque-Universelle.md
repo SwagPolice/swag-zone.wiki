@@ -9,3 +9,9 @@ L'Omnithèque comprend une infinité de salles réparties dans une infinité d'a
 D'aspect, l'Omnithèque ressemble à une grande sphère constituée de plusieurs couches concentriques qui contiennent les différents espaces d'exposition. La couche externe est en permanence en construction pour accueillir de nouvelles trouvailles. La disposition des différentes sections change constamment afin que les nouvelles oeuvres trouvent leur place au plus près d'oeuvres similaires déjà stockées. L'Omnithèque est donc en croissance, en rénovation et en réorganisation permanente.
 
 # Population
+
+L'Omnithèque est peuplée uniquement de résidents-travailleurs, en grande majorité des Saap'I, qui veillent sur les collections et contribuent à les agrandir. Il y a également des représentants d'autres races, mais qui ne représentent qu'une faible part des résidents de cette structure.
+
+Parmi tous ces êtres figure une créature exceptionnelle, Ish'Emdun, une sorte de ver qui a la particularité de pouvoir diviser son corps en entités indépendantes pouvant communiquer entre elles quelle que soit la distance qui les sépare du corps principal. Ish'Emdun sert donc de source principale d'information à l'Omnithèque, ayant rejoint l'initiative volontairement avant de progressivement être réduit en esclavage. Ses corps auxiliaires, pouvant atteindre une taille minuscule, sont présents dans tout le cosmos et fouillent les lieux de connaissances locaux avant de rapporter leurs trouvailles à l'Omnithèque.
+
+Excepté Ish'Emdun, tous les résidents-travailleurs ont une autorisation de travail temporaire, renouvelable mais révocable à tout instant en cas de manquement.
