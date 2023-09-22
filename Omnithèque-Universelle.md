@@ -14,4 +14,16 @@ L'Omnithèque est peuplée uniquement de résidents-travailleurs, en grande majo
 
 Parmi tous ces êtres figure une créature exceptionnelle, Ish'Emdun, une sorte de ver qui a la particularité de pouvoir diviser son corps en entités indépendantes pouvant communiquer entre elles quelle que soit la distance qui les sépare du corps principal. Ish'Emdun sert donc de source principale d'information à l'Omnithèque, ayant rejoint l'initiative volontairement avant de progressivement être réduit en esclavage. Ses corps auxiliaires, pouvant atteindre une taille minuscule, sont présents dans tout le cosmos et fouillent les lieux de connaissances locaux avant de rapporter leurs trouvailles à l'Omnithèque.
 
-Excepté Ish'Emdun, tous les résidents-travailleurs ont une autorisation de travail temporaire, renouvelable mais révocable à tout instant en cas de manquement.
+Excepté Ish'Emdun, tous les résidents-travailleurs ont une autorisation de travail temporaire, renouvelable mais révocable à tout instant en cas de manquement. Leurs rôles sont variés et comprennent les postes de : 
+- Conservateur (de section, d'aile, ...)
+- Agent d'accueil
+- Technicien de surface
+- Déménageur
+- Architecte
+- Architecte d'intérieur 
+- Garde
+- Agent de collecte
+
+# Procéder à une collecte
+
+Le déroulement d'une collecte dépend du type d'oeuvre ou de savoir considéré. S'il s'agit d'une oeuvre tirée à plusieurs exemplaires, il suffira d'en récupérer un. Dans le cas d'une oeuvre unique, il faudra alors collecter le maximum d'informations à son sujet, comme ses dimensions, sa composition, afin d'en créer une réplique quasiment identique au laboratoire de l'Omnithèque.
