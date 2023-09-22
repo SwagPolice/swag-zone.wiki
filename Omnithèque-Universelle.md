@@ -1,0 +1,11 @@
+# Description
+
+L'Omnithèque Universelle, plus souvent nommée Omnithèque, s'apparente à une bibliothèque géante, en expansion constante, qui recense l'ensemble des oeuvres et des savoirs connus du plan physique. Bâtie par les Saap'I, civilisation avide de connaissance, ses étagères accueillent toutes formes d'art, d'artefacts et de vie ayant pu être collectées par eux ou par une entité cosmique qu'ils ont réduit en esclavage, Ish'Emdun.
+
+# Structure
+
+L'Omnithèque comprend une infinité de salles réparties dans une infinité d'ailes, elles-mêmes réparties en sections : livres, sculptures, films, armes... Le savoir et ses supports évoluant constamment à travers le cosmos, l'Omnithèque est toujours proche de la complétion sans jamais pouvoir l'atteindre tout à fait, demandant toujours plus d'agents en charge de collecter les oeuvres et de salles pour les entreposer. Il existe une version numérique de l'Omnithèque, mais les Saap'I (et la plupart des espèces intelligentes) préfèrent avoir une connexion avec un support physique.
+
+D'aspect, l'Omnithèque ressemble à une grande sphère constituée de plusieurs couches concentriques qui contiennent les différents espaces d'exposition. La couche externe est en permanence en construction pour accueillir de nouvelles trouvailles. La disposition des différentes sections change constamment afin que les nouvelles oeuvres trouvent leur place au plus près d'oeuvres similaires déjà stockées. L'Omnithèque est donc en croissance, en rénovation et en réorganisation permanente.
+
+# Population
