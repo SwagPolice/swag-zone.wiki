@@ -5,7 +5,7 @@ La Guilde des Barmans est une association lobbyiste regroupant des producteurs d
 # Membres notables
 - Paul Guaca, de Guaca Alcools et Spiritueux
 - Flint, de Flint&Kro
-- Kro, de Flint%Kro
+- Kro, de Flint&Kro
 - Focow, du Flaming Charles
 - Mark, juste Mark
 - Robeauf, du Robobard
