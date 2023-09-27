@@ -8,4 +8,4 @@ La Guilde des Barmans est une association lobbyiste regroupant des producteurs d
 - Kro, de Flint&Kro
 - Focow, du Flaming Charles
 - Mark, juste Mark
-- Robeauf, du Robobard
+- Robeauf, du RoBoBar
