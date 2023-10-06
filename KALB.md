@@ -14,7 +14,7 @@ Le corps de son père encore tiède dans ses bras, la jeune Wanda Olsam jura de 
 - Hans Pinner, magnat de la presse
 - Niko Clazgreb, gourou de la finance
 - Peter Certain, des Labos OGAMI
-- Sarah Mozaninov, productrice internationale de musique et films
+- Sarah Mozaninov (Solagara), productrice internationale de musique et films
 
 # Personnalités indirectement affiliées
 
