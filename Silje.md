@@ -1,14 +1,14 @@
 # Caractéristiques
 
-- Nom :
-- Prénom : 
-- Identité secrète : 
-- Date de naissance : 
-- Taille : 
-- Poids : 
-- Couleur des cheveux : 
-- Couleur des yeux : 
-- Couleur préférée : 
+- Nom : 
+- Prénom : Silje
+- Identité secrète : Smadja
+- Date de naissance : 14/12/1983
+- Taille : 1m85
+- Poids : 70kg
+- Couleur des cheveux : blonds (blanc cristal)
+- Couleur des yeux : bleus
+- Couleur préférée : bleu
 - Plat favori : 
 - Boisson favorite : 
 - Lieu : 
