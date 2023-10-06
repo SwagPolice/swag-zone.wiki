@@ -1,6 +1,6 @@
 # Caractéristiques
 
-- Nom : 
+- Nom :
 - Prénom : Silje
 - Identité secrète : Smadja
 - Date de naissance : 14/12/1983
@@ -17,7 +17,7 @@
 
 # Relations
 
-- Affiliation : 
+- Affiliation : Millétoile puis Onyxion
 - Famille : 
 - Ennemis : 
 
