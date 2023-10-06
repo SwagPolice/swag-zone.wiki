@@ -18,3 +18,7 @@ La CAGEC est à une place centrale de la collecte et du traitement des données 
 - VLC
 - Monique
 - Veronico
+- Bernadérique
+- Denise
+- Serge de la compta
+- Lucienne
