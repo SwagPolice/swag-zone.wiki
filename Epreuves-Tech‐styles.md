@@ -8,4 +8,5 @@ Les Epreuves Tech-styles existent depuis les débuts de la Police du Swag. Leur 
 
 - Course en sac
 - Bataille d'oreiller
-- tir à la corde
+- Tir à la corde
+- Trampoline
