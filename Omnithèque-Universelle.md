@@ -8,6 +8,8 @@ L'Omnithèque comprend une infinité de salles réparties dans une infinité d'a
 
 D'aspect, l'Omnithèque ressemble à une grande sphère constituée de plusieurs couches concentriques qui contiennent les différents espaces d'exposition. La couche externe est en permanence en construction pour accueillir de nouvelles trouvailles. La disposition des différentes sections change constamment afin que les nouvelles oeuvres trouvent leur place au plus près d'oeuvres similaires déjà stockées. L'Omnithèque est donc en croissance, en rénovation et en réorganisation permanente.
 
+Les couloirs de l'Omnithèque comprennent également une boutique de souvenirs et une halle de restauration, toutes deux les plus grandes de l'Univers. Les revenus de ces activités commerciales permettent de financer les expéditions de collecte. La boutique permet d'acheter des répliques de la plupart des oeuvres exposées et la halle de goûter aux spécialités culinaires des quatre coins du cosmos. La formule à volonté est la plus populaire de la carte.
+
 # Population
 
 L'Omnithèque est peuplée uniquement de résidents-travailleurs, en grande majorité des Saap'I, qui veillent sur les collections et contribuent à les agrandir. Il y a également des représentants d'autres races, mais qui ne représentent qu'une faible part des résidents de cette structure.
