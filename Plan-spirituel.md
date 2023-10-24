@@ -32,12 +32,12 @@ Les pouvoirs de Aurens peuvent être catégorisés en deux sections, selon qu'il
 
 ## La Grande Diffraction
 
-Bien que devant faire le bien et ne pas céder à l'orgueil, les Aurens finirent par se lancer des défis pour comparer leur puissance. Cette escalade des forces en présence couplée à l'impossibilité d'Usar Tama de reprendre le don qu'elle avait offert à ses disciples, la contraignit à commettre l'irréparable, la Grande Diffraction : elle effaça toute trace de son existence et se scinda en deux entités différentes, Kage Mage et Arag Dernim, chacun possédant la moitié de ses pouvoirs. Les Aurens perdirent alors soit la maîtrise de la lumière, soit celle des ombres. Les disciples de l'ombre de Kage Mage se virent alors appelés les Eskiodens et les disciples de la lumière d'Arag Dernim les Insolens, chaque faction n'ayant plus aucun souvenir d'Usar Tama.
-Les Insolens, convaincus de leur légitimité, considèrent depuis les Eskiodens comme des hérétiques et des parias.
-S'en suivit une longue guerre durant laquelle les disciples de l'ombre furent chassés et durent renoncer à leur esprit de corporation pour se faire discrets. Depuis plusieurs millénaires cependant, les Insolens tolèrent plus les Eskiodens mais s'interdisent de communiquer ou de collaborer avec eux.
+Bien que devant faire le bien et ne pas céder à l'orgueil, les Aurens finirent par se lancer des défis pour comparer leur puissance. Cette escalade des forces en présence couplée à l'impossibilité d'Usar Tama de reprendre le don qu'elle avait offert à ses disciples, la contraignit à commettre l'irréparable, la Grande Diffraction : elle effaça toute trace de son existence et se scinda en deux entités différentes, Kage Mage et Arag Dernim, chacun possédant la moitié de ses pouvoirs. Les Aurens perdirent alors soit la maîtrise de la lumière, soit celle des ombres. Les disciples de l'ombre de Kage Mage se virent alors appelés les Exselens et les disciples de la lumière d'Arag Dernim les Insolens, chaque faction n'ayant plus aucun souvenir d'Usar Tama.
+Les Insolens, convaincus de leur légitimité, considèrent depuis les Exselens comme des hérétiques et des parias.
+S'en suivit une longue guerre durant laquelle les disciples de l'ombre furent chassés et durent renoncer à leur esprit de corporation pour se faire discrets. Depuis plusieurs millénaires cependant, les Insolens tolèrent plus les Exselens mais s'interdisent de communiquer ou de collaborer avec eux.
 Malgré toutes ces tensions, il s'avère que la puissance des ex-Aurens a considérablement diminué depuis la Grande Diffraction, même s'ils figurent toujours parmi les être les plus puissants du cosmos.
 
-## Différences entre Insolens et Eskiodens
+## Différences entre Insolens et Exselens
 
 ### Insolens
 
@@ -45,18 +45,18 @@ Les Insolens forment une seule et même faction à travers tout le plan physique
 Les nouvelles recrues sont déterminées par le Haut Conseil Insolens qui utilise de nombreux instruments de divination pour retranscrire la volonté impénétrable d'Arag Dernim, qui prend la forme de mélopées cryptiques.
 Devenir Insolens est un chemin qui demande de la patience et de la volonté. Il faut suivre un entraînement intense dispensé par un Insolens confirmé. Une fois la formation menée à bien, il faut alors entreprendre le rite de passage : réveiller une étoile mourante et prendre possession de sa puissance. Le nouvel Insolens obtiendra alors sa sphère astrale contenant le coeur de l'étoile qui lui conférera sa puissance.
 
-### Eskiodens
+### Exselens
 
-Les Eskiodens sont épars dans l'Univers et ne se rencontrent qu'accidentellement. A l'inverse des Insolens, ils sont capables de passer du plan physique au plan spirituel sans contraintes ou presque.
+Les Exselens sont épars dans l'Univers et ne se rencontrent qu'accidentellement. A l'inverse des Insolens, ils sont capables de passer du plan physique au plan spirituel sans contraintes ou presque.
 Les nouvelles recrues sont convoquées par Kage Mage en personne, dans le monde spirituel. Lui sont alors appris les techniques de l'ombre que l'apprenti devra parfaire seul une fois de retour dans le monde physique.
 Certains maître de l'ombre, qui n'ont pas peur des Insolens ou n'ont juste pas connaissance de la chasse aux adeptes de l'ombre, enseignent et forment les nouveaux venus choisis par Kage Mage. C'est par exemple le cas, sur Terre, du Général Chen, doyen du temple de Shatatrinh.
-Un rite de passage a également lieu pour les Eskiodens : obscurcir une étoile entière grâce au pouvoir de l'ombre.
+Un rite de passage a également lieu pour les Exselens : obscurcir une étoile entière grâce au pouvoir de l'ombre.
 
 # Vie et mort dans le plan spirituel
 
 A leur mort, les Aurens réalisent une assomption dans le monde sprituel : leur corps est transfiguré, leur âme et leur esprit conservés, afin que leur entraînement puisse se poursuivre dans le cas d'une incursion du Néant dans la réalité.
 
-# Quelques Insolens et Eskiodens notables
+# Quelques Insolens et Exselens notables
 
 ## Insolens
 - Esther des Atomic Babes
@@ -64,7 +64,7 @@ A leur mort, les Aurens réalisent une assomption dans le monde sprituel : leur 
 - Crysalis, Autorité du Haut Conseil
 - Starman, voyageur céleste
 
-## Eskiodens
+## Exselens
 - Alice des Atomic Babes
 - Général Shen, de la Ligue des Ombres Chinoises
 - Sélenkis, officier suprème de l'Onyxion
