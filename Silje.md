@@ -15,6 +15,11 @@
 
 # Caractère
 
+Le sens du devoir et son caractère réfléchi peuvent donner à Silje l'impression d'être distante et froide, mais elle est au contraire très attentionnée avec ses proches. Montrant rarement ses émotions, elle s'exprime toujours avec le plus grand calme, même lors de moments difficiles.
+Toujours à l'écoute, il lui arrive parfois de prendre des décisions sans prendre en compte l'avis des autres, en particulier dans des situations critiques, ce qui peut déstabiliser.
+
+Malgré ses nombreuses obligations protocolaires, il lui du temps loin des autres pour se ressourcer. Humble, elle reste fidèle à elle-même malgré son statut d'héroïne, ce qui est un trait commun aux Atomic Babes.
+
 # Relations
 
 - Affiliation : Atomic Babes puis Onyxion
