@@ -41,3 +41,7 @@ En tant que membre des Rois des Enfers, il est responsable d'une partie du domai
 # Expressions fétiches
 
 # Miscellanées
+
+- Quand Hadès porte sa couronne, sa coiffure évoque le tableau L'Île des Morts d'Arnold Böcklin, la couronne représentant les ruines et ses cheveux les arbres.
+- Son sceptre peut se tranformer en guitare, en basse mais aussi en diapason, dont la fréquence peut être modifiée pour atteindre la fréquence de résonance de n'importe quel matériau.
+- Les boutons de ses vêtements représentent les têtes de Cerbère.
