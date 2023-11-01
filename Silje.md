@@ -56,3 +56,6 @@ En tant que Smadja, ses cheveux n'ont plus la même qualité mais peuvent faire 
 # Expressions fétiches
 
 # Miscellanées
+
+- Son nom lui vient de Silje (surprenant !), une fille rencontrée aux balançoires de Nørrebro.
+- Son design, en particulier sous sa forme de Smadja, provient d'un projet datant du collège, comme plusieurs autres personnages.
