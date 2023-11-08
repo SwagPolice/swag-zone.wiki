@@ -10,6 +10,10 @@ Outre les aventures de Cosmo et Dino et celles du Rainbow Star, il y a plusieurs
 - Format envisagé : comic strip
 - Pitch : en tant que chaînon manquant entre startup et institution publique, la CAGEC mêle avec brio dramas et hypocrisie. Des souvenirs de Monique aux déboires de Veronico, il y a toujours une nouvelle histoire à la machine à café !
 
+## Fabz
+- Format envisagé : BD
+- Pitch : Méline, Marine et Juliette forment le trio des Fabz, équipe d'élite de la Police du Swag répondant aux ordres directs de Fabu.
+
 ## La ballade de Victoria
 - Format envisagé : BD
 - Pitch : élevée sur le chemin de la Lumière avant que la mort de ses guides spirituelles ne l'éveille à l'Ombre, Victoria jure de dissiper les ténèbres qui entourent les Insolens et leur passé.  
