@@ -33,3 +33,7 @@ Outre les aventures de Cosmo et Dino et celles du Rainbow Star, il y a plusieurs
 ## La lueur des étoiles déchues
 - Format envisagé : pièce de théâtre
 - Pitch : à l'issue du briefing, les Atomic Babes savent qu'il s'agit de leur dernière mission. Pas parce que la retraite les attend, mais parce qu'elles mourront. Leur dévotion sans faille avait-elle été émaillée par leurs récents agissement ? Les soeurs de toujours se déchireront-elles face à leur destin ?
+
+## Monique, voyageuse dimensionnelle
+- Format envisagé : BD
+- Pitch : pour beaucoup, Monique reste la standardiste sans âge de la CAGEC ou l'hôtesse d'accueil de la Tour Fabu. Cependant, chaque bibelot sur son bureau ne vient pas d'une boutique de souvenirs, mais constitue un trophée d'une aventure de jeunesse, quand elle bravait encore les dangers du cosmos et des Enfers !
