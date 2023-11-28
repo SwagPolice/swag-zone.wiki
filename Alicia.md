@@ -8,8 +8,8 @@
 - Poids : 75kg
 - Couleur des cheveux : brun
 - Couleur des yeux : noirs
-- Couleur préférée : rouge
-- Plat favori : 
+- Couleur préférée : /
+- Plat favori : /
 - Boisson favorite : Desperados
 - Lieu : Spiridion
 
@@ -37,10 +37,12 @@ Ses armes à injection, comme son fusil-mitrailleur et son pistolet, utilisent d
 
 - fatal...
 - la piquouze
+- le moraton
 - gillipollas
 - patetico
 - tu es subnormal
 - la subnormalidad, la sous-normalité
 - parfois j'aimerais mourir
+- it's a long story
 
 # Miscellanées
