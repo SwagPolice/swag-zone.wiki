@@ -4,7 +4,7 @@
 - Prénom : Alicia
 - Identité secrète : /
 - Date de naissance : 
-- Taille : 1m70
+- Taille : 1m75
 - Poids : 75kg
 - Couleur des cheveux : brun
 - Couleur des yeux : noirs
