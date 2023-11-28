@@ -15,7 +15,7 @@
 
 # Caractère
 
-Sous ses airs flegmatiques, Alicia cache un tempérament de feu qui fait honneur à son sang hispanique. En permanence entre fatigue et énergie débordante, ses réactions sont imprévisibles et oscillent entre affection chaleureuse et menaces de mort.
+Sous ses airs flegmatiques, Alicia cache un tempérament de feu qui fait honneur à son sang hispanique. En permanence à la frontière entre fatigue extrême et énergie débordante, ses réactions sont imprévisibles et oscillent entre affection chaleureuse et menaces de mort.
 
 Bien plus prompte à motiver les troupes pour une soirée que pour travailler, elle contribue tout de même grandement aux succès du Département Tactique et Technique de la Police du Swag, où elle officie en tant que chercheuse en chimie et biologie.
 
@@ -26,6 +26,14 @@ Bien plus prompte à motiver les troupes pour une soirée que pour travailler, e
 - Ennemis : 
 
 # Histoire
+
+Arrivée pour ses études de chimie à Spiridion, Alicia n'en est jamais repartie. Etait-ce par pur flemme ou à cause du tourbillon de la vie ? La seule certitude est qu'il s'agit d'une longue histoire...
+
+Sur le campus de l'université, elle partage un logement avec Baptiste, et les deux se lient d'amitié. Ils rejoignent alors la Police du Swag ensemble, après avoir rencontré Jenkins du Département Tactique et Technique lors du Forum Rencontre afin d'y faire leurs stages de fin d'études. Ils seront nommés agents permanents de la section d'élite, la Brigade des Stupres, à l'issue de cette première expérience.
+
+Alicia poursuit ses recherches sur les mécanismes de sous-normalité au sein des laboratoires de la Police du Swag, développant de nouveaux moyens de débilitation et de soins à ajouter à l'arsenal de gadgets des agents. Elle a notamment contribué à la mise au point du fabuliseur de dernière génération qui équipe tous les membres de la PdS.
+
+Amie de Cosmo et Dino qu'elle a connus par Baptiste lors de nombreuses soirées, elle prend un malin plaisir à les tourmenter, et les deux comparses lui rendent coup pour coup, sans ménagement aucun!
 
 # Capacités et pouvoirs
 
