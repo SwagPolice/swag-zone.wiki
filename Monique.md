@@ -5,7 +5,7 @@
 - Identité secrète : /
 - Date de naissance : /
 - Taille : 1m65
-- Poids : 55kg
+- Poids : 75kg
 - Couleur des cheveux : châtains
 - Couleur des yeux : noirs
 - Couleur préférée : orange
