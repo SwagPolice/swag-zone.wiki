@@ -19,6 +19,8 @@ Sous ses airs flegmatiques, Alicia cache un tempérament de feu qui fait honneur
 
 Bien plus prompte à motiver les troupes pour une soirée que pour travailler, elle contribue tout de même grandement aux succès du Département Tactique et Technique de la Police du Swag, où elle officie en tant que chercheuse en chimie et biologie.
 
+Bon à savoir : elle ne trompe jamais personne à part ses mecs, et elle essaie de changer sans s'en donner les moyens.
+
 # Relations
 
 - Affiliation : Police du Swag, Brigade des Stupres
@@ -52,5 +54,6 @@ Ses armes à injection, comme son fusil-mitrailleur et son pistolet, utilisent d
 - la subnormalidad, la sous-normalité
 - parfois j'aimerais mourir
 - it's a long story
+- yé né soui plou la mem, yé changè
 
 # Miscellanées
