@@ -29,145 +29,139 @@
 
 # Miscellanées
 
--- Nouvelle version
+-- Nouvelle version (de https://www.dabblewriter.com/articles/character-template)
 
-# Demographics
+# Social
 
-Name:
-Age:
-Sex/Gender:
-Ethnicity:
-Occupation:
-Socioeconomic status:
-Education:
-Other notes:
-‍
+- Nom :
+- Aussi connu comme :
+- Age :
+- Sexe :
+- Ethnie :
+- Métier :
+- Statut socio-économique :
+- Etudes :
+- Autres :
 
-# Physical Appearance
+# Apparence
 
-Eye color:
-Skin color:
-Hair color:
-Height:
-Weight:
-Body type:
-Fitness level:
-Tattoos:
-Scars/Birthmarks:
-Other distinguishing features:
-Disabilities:
-Fashion style:
-Accessories:
-Cleanliness/Grooming:
-Posture/Gait:
-Tics:
-Coordination (or lack thereof):
-Weaknesses:
-Other notes:
+- Couleur des yeux :
+- Couleur de peau :
+- Couleur des cheveux :
+- Taille :
+- Poids : 
+- Corpulence :
+- Forme physique :
+- Tatouages : 
+- Cicatrices ou marques : 
+- Autre signes distinctifs :
+- Handicaps :
+- Style :
+- Accessoires : 
+- Posture :
+- Tics :
+- Other notes :
 
-# History
+# Histoire
 
-Birth date:
-Place of birth:
-Key family members:
-Notable events/milestones:
-Criminal record:
-Affiliations:
-Skeletons in the closet:
-Other notes:
+- Date de naissance :
+- Lieu de naissance : 
+- Membres importants de la famille : 
+- Evénements marquants : 
+- Casier judiciaire : 
+- Affiliations :
+- Secrets : 
+- Autres :
 
-# Psychological Traits
+# Personnalité
 
-Personality type:
-Personality traits:
-Temperament:
-Introvert/Extrovert:
-Mannerisms:
-Educational background:
-Intelligence:
-Self-esteem:
-Hobbies:
-Skills/talents:
-Loves:
-Morals/Virtues:
-Phobias/Fears:
-Angered by:
-Pet peeves:
-Obsessed with:
-Routines:
-Bad habits:
-Desires:
-Flaws:
-Quirks:
-Favorite sayings:
-Disabilities:
-Secrets:
-Regrets:
-Accomplishments:
-Memories:
-Other notes:
+- Type de personnalité :
+- Traits de personnalité : 
+- Tempérament :
+- Introverti/Extraverti :
+- Manières :
+- Education :
+- Intelligence :
+- Estime de soi :
+- Hobbies :
+- Compétences et Talents :
+- Amours :
+- Vertus :
+- Peurs :
+- Sources de colère : 
+- tue-l'amour : 
+- Passionné par : 
+- Routines :
+- Mauvaises habitudes : 
+- Désirs :
+- Défauts :
+- Petit truc en plus : 
+- Phrases fétiches : 
+- Handicaps : 
+- Secrets :
+- Regrets :
+- Succès :
+- Souvenirs :
+- Autres : 
 
 # Communication
 
-Languages known:
-Preferred communication methods:
-Accent:
-Style and pacing of speech:
-Pitch:
-Laughter:
-Smile:
-Use of gestures:
-Facial expressions:
-Verbal expressions:
-Other notes:
+- Langues connues : 
+- Moyens de communication favoris : 
+- Accent:
+- Style et vitesse d'élocution :
+- Intonations :
+- Rire :
+- Sourire :
+- Langage corporel :
+- Expressions faciales :
+- Expressions favorites:
+- Autres : 
 
-# Strengths, Weaknesses, and Abilities
+# Capacités
 
-Physical strengths:
-Physical weaknesses:
-Intellectual strengths:
-Intellectual weaknesses:
-Interpersonal strengths:
-Interpersonal weaknesses:
-Physical abilities:
-Magical abilities:
-Physical illnesses/conditions:
-Mental illnesses/conditions:
-Other notes:
+- Forces physiques : 
+- Faiblesses physiques : 
+- Forces mentales : 
+- Faiblesses mentales : 
+- Forces interpersonnelles : 
+- Faiblesses interpersonnelles : 
+- Capacités physiques :
+- Capacités non-physiques :
+- Maladies : 
+- Autres : 
 
-# Relationships
+# Relations
 
-Partner(s)/Significant other(s):
-Lover(s):
-Parents/Guardians:
-Children:
-Grandparents:
-Grandchildren:
-Family:
-Pets:
-Best friends:
-Friends:
-Rivals:
-Enemies:
-Colleagues:
-Mentors/Teachers:
-Idols/Role models:
-Followers:
-Strangers:
-Non-living things:
-Clubs/Memberships:
-Social media presence:
-Public perception of them:
-Other notes:
-Character Growth
+- En couple avec : 
+- Aime : 
+- Parents :
+- Enfants :
+- Grand-parents :
+- Petits-enfants :
+- Famille :
+- Animaux :
+- Meilleurs amis :
+- Amis :
+- Rivaux :
+- Ennemis :
+- Collègues :
+- Maîtres/professeurs :
+- Idoles/modèles:
+- Clubs/Associations:
+- Réseaux sociaux :
+- Opinion publique :
+- Autres : 
 
-Character archetype:
-Character arc:
-Core values:
-Internal conflicts:
-External conflicts:
-Goals: 
-Motivations:
-Epiphanies:
-Significant events/plot points:
-Other notes:
+# Développement
+
+- Archétype : 
+- Arc de personnage :
+- Valeurs profondes : 
+- Conflits intérieurs :
+- Conflits extérieurs :
+- Objectifs : 
+- Motivations :
+- Révélations :
+- Moments charnières :
+- Autres : 
