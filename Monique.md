@@ -21,7 +21,7 @@
 
 # Histoire
 
-Monique est une standardiste et agent d'accueil, qui a travaillé au sein de structures très différentes.
+Monique est une standardiste et agente d'accueil, qui a travaillé au sein de structures très différentes.
 
 Sa première expérience professionnelle connue est au poste d'agent d'accueil au commissariat principal de Callipolis. Elle y accueille les officiers de police et les citoyens pour prendre leurs plaintes. Elle a également un rôle de secrétaire auprès du commissaire, Gogneless.
 
