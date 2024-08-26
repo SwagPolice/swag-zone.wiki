@@ -6,6 +6,8 @@ Le Néant était là avant l’Univers, ce dernier ayant été formé par Unuun 
 
 Le Néant n’a pas de lois physiques, est totalement noir et corrompt les êtres qui s’y aventurent, ce qui rend les expéditions pratiquement impossibles. Une exception semble être les Aurens, qui peuvent bâtir des phares anéantiques pour créer des chemins sécurisés dans cette dimension.
 
+Les rares récits de voyageurs néantiques racontent tous la même chose à son sujet : ils voient des yeux, des bouches et parfois même des mains se dessiner sur le canevas entièrement noir, comme des broderies malsaines qui cherchent à annihiler tous ceux qui osent s'aventurer dans le Néant.
+
 # Histoire
 
 Unuun et DOX, persécutés par les autres entités du Néant comme tous leurs compagnons ayant de l’intérêt pour la création, créèrent une minuscule poche de matière dans laquelle ils se réfugièrent, que nous connaissons aujourd’hui sous le nom d’Univers. Ordonnant cette nouvelle création de ses lois physiques jusqu’à sa structure, leur objectif était d’offrir à ce nouveau monde un moyen de se protéger, ce pourquoi ils inventèrent la Vie en la personne de Solagara, pour que la créativité puisse se multiplier d’elle-même.
