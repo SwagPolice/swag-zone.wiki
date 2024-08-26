@@ -38,4 +38,5 @@ Le Rainbow Star la croise également lors du casse de l'Omnithèque, où elle fa
 # Miscellanées
 
 Monique pourrait être originaire de Millétoile et avoir officié en tant qu'assistante de Titanoyesque. Exposée au swagium, elle aurait alors obtenu un pouvoir unique lui permettant de voyager entre les dimensions.
+
 Une autre origine possible raconte qu'elle était DJ et, peu après la fin de son set, un portail vers un autre monde l'aurait aspirée, changeant sa vie à tout jamais.
