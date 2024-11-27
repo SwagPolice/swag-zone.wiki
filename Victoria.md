@@ -1,6 +1,6 @@
 # Caractéristiques
 
-- Nom :
+- Nom : Mailleur
 - Prénom : Victoria
 - Identité secrète : 
 - Date de naissance : 
@@ -19,9 +19,13 @@
 
 - Affiliation : Insolens puis Aurens
 - Famille : 
-- Ennemis : puis Insolens, Néant
+- Ennemis : Exselens puis Insolens, Néant
 
 # Histoire
+
+Victoria naît dans une colonie de Millétoile, la planète Ebise, au sein d'une famille de pêcheurs et de marchands. Impliquée dans les activités commerciales de son entourage depuis le plus jeune âge, elle développe son sens des affaires et sa compréhension des enjeux et des stratégies.
+
+Repérée par les outils de détection des Insolens, une délégation est envoyée pour la recruter au sein de l'Ordre, que suivent Eivor et Alice. 
 
 # Capacités et pouvoirs
 
