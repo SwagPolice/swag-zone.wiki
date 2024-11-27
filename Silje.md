@@ -24,11 +24,11 @@ Malgré ses nombreuses obligations protocolaires, il lui du temps loin des autre
 
 - Affiliation : Atomic Babes puis Onyxion
 - Famille : roi et reine de Millétoile, Skylar et Trisha (famille biologique)
-- Ennemis : Onyxion puis Coalition, Rainbow Star
+- Ennemis : Millétoile, Coalition puis Onyxion
 
 # Histoire
 
-Silje nait dans le laboratoire ultra-secret de Millétoile le même jour que les autres sujets du projet STELLA. Née la première, elle se voit attribuer un nom commencant par la première lettre du projet.
+Silje nait dans le laboratoire ultra-secret de Millétoile le même jour que les autres sujets du projet STELLA. Née la première, elle se voit attribuer un nom commençant par la première lettre du projet.
 
 Grandissant dans l'enceinte du laboratoire sous le regard bienveillant du professeur Maujeau, elle ne manifeste aucun pouvoir alors que ses soeurs d'expérience apprennent déjà à les maitriser. Elle est même handicapée par la longueur de ses cheveux, qui poussent à une vitesse folle.
 
