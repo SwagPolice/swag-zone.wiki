@@ -35,6 +35,10 @@ Les émoriens sont des être psychiques que l'évolution a transformés en créa
 
 Les loreléins sont des créatures sous-marines, vivant dans les océans d'hydrocarbures de la planète Lorel. Très agiles dans leur environnement liquide, il leur est interdit d'accéder à la surface car le moindre contact avec l'atmosphère les ferait prendre feu instantanément. Rares sont les loreléins assez courageux pour braver le danger et partir à l'aventure dans leur combinaison intégrale, qui les fait ressembler à des robots cracheurs de feu.
 
+## Saap'I
+
+Les Saap'I sont des créatures à mi-chemin entre l'insecte et le caméléon, dont l'étendue des capacités physiques et mentales rendraient jaloux n'importe quelle autre espèce. Leur vue est semblable à celle de la crevette-mante, ils peuvent se rendre invisible et se déplacer sur n'importe quel type de surface. Leur but en tant qu'espèce est de collecter l'ensemble du savoir de l'Univers, chose pour laquelle ils se passionnent et sans laquelle ils dépérissent autrement. Les Saap'I fonctionnent en eusocialité, comme les fourmis, chaque individu naissant avec une morphologie adaptée à un rôle précis au sein de la société. Ils résident pour la plupart au sein de l'Omnithèque Universelle, qui leur sert de ruche mais aussi de centre de stockage du savoir, ce qui en fait également leur plus importante source de revenu. Il existe également d'autres colonies à travers le cosmos, qui servent le plus souvent de relais à l'Omnithèque.
+
 # Vie et mort dans le plan physique
 
 A leur mort, les mortels voient leur corps se désagréger, leur esprit rejoindre le plan spirituel et leur âme le plan animique.
