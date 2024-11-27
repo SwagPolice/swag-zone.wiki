@@ -55,5 +55,6 @@ Ses armes à injection, comme son fusil-mitrailleur et son pistolet, utilisent d
 - parfois j'aimerais mourir
 - it's a long story
 - yé né soui plou la mem, yé changè
+- on se rigole beaucoup
 
 # Miscellanées
