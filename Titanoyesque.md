@@ -7,7 +7,7 @@
 - Taille : 1m95
 - Poids : 93kg
 - Couleur des cheveux : bruns
-- Couleur des yeux : marrons
+- Couleur des yeux : marron
 - Couleur préférée : orange
 - Plat favori : 
 - Boisson favorite : 
