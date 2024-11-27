@@ -39,45 +39,45 @@ Grand séducteur devant l'éternel, il se renseigne également sur ce que veulen
 
 # Social
 
-- Nom :
+- Nom : Dino 
 - Aussi connu comme :
-- Age :
-- Sexe :
+- Date de naissance : 08/12/1996
+- Sexe : Homme
 - Ethnie :
-- Métier :
-- Statut socio-économique :
-- Etudes :
+- Métier : agent de la Police du Swag
+- Statut socio-économique : 
+- Etudes : ingénieur
 - Autres :
 
 # Apparence
 
-- Couleur des yeux :
-- Couleur de peau :
-- Couleur des cheveux :
-- Taille :
-- Poids : 
-- Corpulence :
-- Forme physique :
-- Tatouages : 
-- Cicatrices ou marques : 
-- Autre signes distinctifs :
-- Handicaps :
-- Style :
-- Accessoires : 
-- Posture :
-- Tics :
-- Other notes :
+- Couleur des yeux : marron
+- Couleur de peau : blanche
+- Couleur des cheveux : bruns
+- Taille : 1m82
+- Poids : 70kg
+- Corpulence : mince
+- Forme physique : en forme
+- Tatouages : /
+- Cicatrices ou marques : /
+- Autre signes distinctifs : /
+- Handicaps : / 
+- Style : classique ascendant velours côtelé
+- Accessoires : lunettes PdS, montre
+- Posture : légèrement avancée
+- Tics : /
+- Other notes : /
 
 # Histoire
 
-- Date de naissance :
-- Lieu de naissance : 
-- Membres importants de la famille : 
-- Evénements marquants : 
-- Casier judiciaire : 
-- Affiliations :
-- Secrets : 
-- Autres :
+- Date de naissance : 08/12/1996
+- Lieu de naissance : Spiridion, Terre
+- Membres importants de la famille : /
+- Evénements marquants : /
+- Casier judiciaire : /
+- Affiliations : Police du Swag
+- Secrets : /
+- Autres : /
 
 # Personnalité
 
@@ -112,15 +112,15 @@ Grand séducteur devant l'éternel, il se renseigne également sur ce que veulen
 
 # Communication
 
-- Langues connues : 
+- Langues connues : français, anglais, danois
 - Moyens de communication favoris : 
-- Accent:
-- Style et vitesse d'élocution :
+- Accent: /
+- Style et vitesse d'élocution : 
 - Intonations :
 - Rire :
 - Sourire :
 - Langage corporel :
-- Expressions faciales :
+- Expressions faciales : 
 - Expressions favorites:
 - Autres : 
 
