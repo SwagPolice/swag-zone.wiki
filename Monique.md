@@ -50,3 +50,5 @@ Elles arrivent à un relais galactique où elles font la connaissance de Nana, n
 Monique pourrait être originaire de Millétoile et avoir officié en tant qu'assistante de Titanoyesque. Exposée au swagium, elle aurait alors obtenu un pouvoir unique lui permettant de voyager entre les dimensions.
 
 Une autre origine possible raconte qu'elle était DJ et, peu après la fin de son set, un portail vers un autre monde l'aurait aspirée, changeant sa vie à tout jamais.
+
+Elle adore les bibelots et babioles en tout genre, qu'elle collectionne sur son bureau. À y regarder de plus près, certains semblent receler plus de secrets qu'il n'y paraît au premier abord...
